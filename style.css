@@ -1,0 +1,387 @@
+/* style.css */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background: #0077cc;
+  color: white;
+  /* Bỏ padding để logo có thể chiếm toàn bộ chiều cao */
+  height: 120px; /* Đặt chiều cao cố định cho header */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  width: 100%;
+  height: 100%; /* Cho phép div logo chiếm hết chiều cao header */
+}
+
+.logo img {
+  height: 100%; /* Đặt chiều cao 100% để bằng với header */
+  width: 100%; /* Đặt chiều rộng 100% để bằng với header */
+  object-fit: cover; /* Giữ tỷ lệ ảnh, cắt phần thừa nếu cần */
+}
+
+.menu {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  padding: 15px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: rgb(6, 6, 6);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: all 0.3s ease; /* Làm mượt tất cả hiệu ứng chuyển đổi */
+}
+
+nav a:hover {
+  background-color: #e9568f; /* Màu xanh của header */
+  color: white;
+}
+
+/* --- CSS cho Banner Slider --- */
+.carousel-item {
+  height: 70vh; /* Đặt chiều cao cho slider, khoảng 70% chiều cao màn hình */
+  min-height: 400px; /* Chiều cao tối thiểu */
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+.carousel-caption {
+  /* Tùy chỉnh vị trí và nền cho nội dung caption */
+  bottom: 50%;
+  transform: translateY(50%);
+  background-color: rgba(0, 0, 0, 0.5); /* Lớp nền mờ để chữ dễ đọc */
+  padding: 20px 40px;
+  border-radius: 10px;
+}
+/* --- Kết thúc CSS cho Banner Slider --- */
+
+.btn {
+  background: #ff6600;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 50px 20px;
+  background: white;
+}
+
+.features h1 {
+  width: 100%;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.features-left {
+  flex: 1; /* Tự động chiếm không gian còn lại */
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Thay thế cho thẻ <br> */
+}
+
+.features-right {
+  width: 300px; /* Đặt chiều rộng cố định */
+  flex-shrink: 0; /* Ngăn không cho cột bị co lại */
+}
+
+.features-right .image {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.features-right img {
+  width: 100%;
+  height: auto;
+}
+
+.feature {
+  background: #eaeaea;
+  padding: 20px;
+  border-radius: 10px;
+  /* Bỏ text-align: center để nội dung căn trái mặc định */
+}
+
+.noidung1 {
+  display: flex;
+  align-items: flex-start; /* Căn các mục lên trên cùng */
+  gap: 20px; /* Khoảng cách giữa ảnh và nội dung */
+}
+
+.noidung1 img {
+  width: 30%; /* Giảm chiều rộng của ảnh */
+  flex-shrink: 0; /* Ngăn ảnh bị co lại */
+}
+
+.noidung1-content {
+  flex: 1; /* Phần nội dung chiếm hết không gian còn lại */
+text-align: left; /* Căn chữ về bên trái */
+}
+
+.features-bottom-row {
+  display: flex;
+  gap: 15px; /* Khoảng cách giữa các mục */
+}
+
+.features-bottom-row > article { /* Áp dụng cho thẻ article mới */
+  flex: 1; /* Chia đều không gian cho 3 mục */
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.features-bottom-row img {
+  width: 100%;
+}
+
+.feature img {
+  /* Bỏ width: 100% ở đây để không ảnh hưởng đến .noidung1 img */
+  margin-bottom: 15px;
+}
+
+.recomment {
+  display: flex;
+  flex-direction: column; /* Sắp xếp các ảnh theo chiều dọc */
+  gap: 20px;
+  padding: 20px;
+  background: white; /* Thêm nền trắng cho đồng bộ */
+}
+
+.recomment img {
+  width: 100%; /* Mỗi ảnh chiếm 100% chiều rộng của container */
+  height: auto; /* Giữ đúng tỷ lệ ảnh */
+  border-radius: 10px; /* Bo tròn góc cho đẹp hơn */
+}
+
+.news {
+  display: flex;
+  gap: 20px;
+  padding: 50px 20px;
+  background: white;
+}
+
+.news-left {
+  flex: 1;
+}
+
+.news-right {
+  width: 300px;
+  flex-shrink: 0;
+}
+
+.news-right .images {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.news-right img {
+  width: 100%;
+  height: auto;
+}
+
+.hinhnen {
+  margin-bottom: 20px;
+}
+
+.hinhnen img {
+  width: 100%;
+  display: block;
+}
+
+.hinhnen ul {
+  width: 100%;
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.hinhnen li {
+  flex: 1; /* Chia đều không gian */
+  text-align: center;
+  padding: 15px;
+  background-color: #333; 
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.hinhnen li:hover {
+  background-color: #e9568f; 
+}
+
+.row-top, .row-bottom {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.news-item {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px; 
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 5px;
+  transition: all 0.2s ease-in-out; /* Thêm hiệu ứng chuyển động */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.news-item:hover {
+  transform: translateY(-3px); /* Nhấc lên một chút khi hover */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Tăng bóng để tạo chiều sâu */
+}
+
+.news-item img {
+  width: 80px; /* Kích thước ảnh */
+  height: auto;
+  flex-shrink: 0; /* Ngăn ảnh bị co lại */
+  border-radius: 3px;
+}
+
+.news-item p {
+  margin: 0; /* Bỏ margin mặc định của thẻ p */
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* --- CSS cho Slider Logo chạy liên tục --- */
+.logo-slider-section {
+  padding: 50px 20px;
+  background-color: #f8f9fa; /* Màu nền xám nhạt */
+}
+
+.logo-slider-section h2 {
+  margin-bottom: 40px;
+  font-weight: bold;
+  color: #333;
+}
+
+.logo-slider {
+  overflow: hidden; /* Ẩn các logo bên ngoài vùng hiển thị */
+  position: relative;
+  width: 100%;
+}
+
+.logo-track {
+  display: flex;
+  /* Tổng số logo (10 * 2) nhân với chiều rộng ước tính của mỗi logo */
+  width: calc(200px * 20); 
+  animation: scroll 40s linear infinite; /* Tên animation, thời gian, kiểu và lặp lại */
+}
+
+.logo-slider:hover .logo-track {
+  animation-play-state: paused; /* Tạm dừng khi di chuột vào */
+}
+
+.logo-track img {
+  width: 200px; /* Chiều rộng cố định cho mỗi logo */
+  max-height: 80px; /* Chiều cao tối đa cho logo */
+object-fit: contain; /* Đảm bảo logo hiển thị trọn vẹn */
+  margin: 0 20px; /* Khoảng cách giữa các logo */
+  filter: grayscale(100%); /* Chuyển logo thành màu xám */
+  transition: filter 0.3s ease;
+}
+
+.logo-track img:hover {
+  filter: grayscale(0%); /* Hiển thị màu gốc khi di chuột vào */
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    /* Di chuyển sang trái bằng đúng chiều rộng của 10 logo đầu tiên */
+    transform: translateX(calc(-200px * 10 - 40px * 10)); 
+  }
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0077cc;
+  color: white;
+}
+footer img {
+    width: 100%;
+    height: auto;
+}
+
+/* --- CSS cho Responsive --- */
+
+/* 1. Máy tính bảng (Tablets) - màn hình nhỏ hơn 992px */
+@media (max-width: 991.98px) {
+  .features, .news {
+    flex-direction: column; /* Xếp các cột chính theo chiều dọc */
+  }
+
+  .features-right, .news-right {
+    width: 100%; /* Cho cột bên phải chiếm toàn bộ chiều rộng */
+    margin-top: 30px; /* Tạo khoảng cách với nội dung bên trên */
+  }
+
+  .hinhnen ul {
+    flex-wrap: wrap; /* Cho phép các mục trong tab tin tức xuống dòng */
+  }
+
+  .hinhnen li {
+    flex-basis: 50%; /* Mỗi mục chiếm 50% chiều rộng */
+  }
+}
+
+/* 2. Điện thoại di động (Mobile) - màn hình nhỏ hơn 768px */
+@media (max-width: 767.98px) {
+  nav ul {
+    flex-direction: column; /* Xếp các mục menu theo chiều dọc */
+    align-items: center; /* Căn giữa các mục menu */
+    gap: 10px;
+  }
+
+  .features-bottom-row, .row-top, .row-bottom {
+    flex-direction: column; /* Xếp các bài viết trong hàng theo chiều dọc */
+  }
+
+  .noidung1 {
+    flex-direction: column; /* Xếp ảnh và nội dung của tin nổi bật nhất theo chiều dọc */
+    align-items: center;
+    text-align: center;
+  }
+
+  .noidung1 img {
+    width: 60%; /* Điều chỉnh lại kích thước ảnh cho phù hợp */
+    margin-bottom: 15px;
+  }
+
+  .noidung1-content {
+    text-align: center; /* Căn giữa nội dung */
+  }
+}
